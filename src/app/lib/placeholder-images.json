@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-main",
+      "description": "High-end minimalist fashion editorial",
+      "imageUrl": "https://picsum.photos/seed/axis-vibe-hero/1920/1080",
+      "imageHint": "minimalist fashion"
+    },
+    {
+      "id": "cat-men",
+      "description": "Men's tailored collection",
+      "imageUrl": "https://picsum.photos/seed/axis-men/800/1000",
+      "imageHint": "men's fashion"
+    },
+    {
+      "id": "cat-women",
+      "description": "Women's minimalist collection",
+      "imageUrl": "https://picsum.photos/seed/axis-women/800/1000",
+      "imageHint": "women's fashion"
+    },
+    {
+      "id": "cat-kids",
+      "description": "Premium children's wear",
+      "imageUrl": "https://picsum.photos/seed/axis-kids/800/1000",
+      "imageHint": "children's fashion"
+    },
+    {
+      "id": "prod-1",
+      "description": "Oversized Wool Coat",
+      "imageUrl": "https://picsum.photos/seed/axis-p1/600/800",
+      "imageHint": "wool coat"
+    },
+    {
+      "id": "prod-2",
+      "description": "Silk Slip Dress",
+      "imageUrl": "https://picsum.photos/seed/axis-p2/600/800",
+      "imageHint": "silk dress"
+    },
+    {
+      "id": "prod-3",
+      "description": "Tailored Trousers",
+      "imageUrl": "https://picsum.photos/seed/axis-p3/600/800",
+      "imageHint": "tailored trousers"
+    },
+    {
+      "id": "prod-4",
+      "description": "Minimalist Leather Boots",
+      "imageUrl": "https://picsum.photos/seed/axis-p4/600/800",
+      "imageHint": "leather boots"
+    }
+  ]
+}
