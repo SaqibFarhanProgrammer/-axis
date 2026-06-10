@@ -1,9 +1,10 @@
+
 {
   "placeholderImages": [
     {
       "id": "hero-main",
-      "description": "High-end minimalist fashion editorial",
-      "imageUrl": "https://picsum.photos/seed/axis-vibe-hero/1920/1080",
+      "description": "Minimalist high-fashion editorial in architectural setting",
+      "imageUrl": "https://picsum.photos/seed/axis-minimal-fashion/1920/1080",
       "imageHint": "minimalist fashion"
     },
     {

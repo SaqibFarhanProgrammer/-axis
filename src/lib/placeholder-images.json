@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-main",
-      "description": "Premium fashion model in minimalist architectural setting",
-      "imageUrl": "https://picsum.photos/seed/axis-hero/1920/1080",
-      "imageHint": "fashion model"
+      "description": "Minimalist high-fashion editorial in architectural setting",
+      "imageUrl": "https://picsum.photos/seed/axis-minimal-fashion/1920/1080",
+      "imageHint": "minimalist fashion"
     },
     {
       "id": "cat-men",
